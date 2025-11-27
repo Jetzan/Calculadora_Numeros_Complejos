@@ -1,0 +1,320 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100svh;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+header{
+    background-color: #171717;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem;
+}
+.title{
+    background-color: #3A3A3A;
+    border-radius: 20px;
+    padding: 0.7rem;
+    text-align: center;
+    width: fit-content;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    justify-content: center;
+
+}
+
+
+.main-left{
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  width: 50%;
+}
+.main-right{
+  width: 50%;
+  display: flex;
+  align-items: center;
+}
+
+.container-representacion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0.5rem
+}
+
+.container-representacion h5{
+  font-size: 1.1rem;
+}
+
+
+.switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background: #ddd;
+  padding: 1rem;
+  border-radius: 30px;
+  border: 2px solid #233D50;
+  gap: 0;
+  width: 30vw;
+  height: 8vh;
+}
+
+/* Ocultar los radios */
+.switch input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Estilos de los botones (labels) */
+.switch label {
+  width: 50%;
+  cursor: pointer;
+  z-index: 2;
+  text-align: center;
+  font-size: 1.5rem;
+  
+}
+
+.switch label:hover{
+  color: #3A3A3A;
+}
+
+/* El foco (la bolita que se mueve) */
+.switch .foco {
+  position: absolute;
+  width: 49%;   /* resta para generar espacio horizontal */
+  height: 90%; /* resta para generar espacio vertical */
+
+  /* Posición dentro del switch */
+  left: 4px;  /* espacio a la izquierda */
+  background: #233D50;
+  border-radius: 25px;
+  z-index: 1;
+  transition: 0.2s;
+}
+
+/* Cuando está seleccionado "Polar" mover el foco */
+#representacion-polar:checked ~ .foco {
+  left: 50%;
+}
+/* color por defecto */
+.switch label {
+  color: #999999;
+  transition: color 0.15s, font-weight 0.15s;
+}
+
+/* usa ~ en vez de + porque tus labels no están inmediatamente después del input */
+#representacion-rectangular:checked ~ label[for="representacion-rectangular"],
+#representacion-polar:checked ~ label[for="representacion-polar"] {
+  color: white;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+
+
+
+.numeros p{
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.numero{
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  
+  .numero input{
+    padding: 1vh 1vw;
+    font-size: 1.3rem !important;
+    border-radius: 20px;
+    background-color: transparent  !important;
+    width: 40%;
+  }
+  
+  .numero input:-webkit-autofill,
+  .numero input:-webkit-autofill:hover,
+  .numero input:-webkit-autofill:focus,
+  .numero input:-webkit-autofill:active {
+    -webkit-text-fill-color: black;          /* color texto normal */
+    box-shadow: 0 0 0px 1000px white inset;  /* fondo normal */
+
+}
+
+
+
+.numeroPolar{
+  border: none;
+  border-left: 4px solid black ;
+  border-bottom: 4px solid black;
+  border-bottom-left-radius: 0 !important; 
+
+}
+
+
+
+.numero .j-imaginario{
+    display: block;
+    font-size: 1.5rem;
+}
+.numero .signo-grados{
+    display: none;
+    font-size: 2rem;
+}
+
+.operations{
+  display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   grid-gap: 1rem;
+   align-items: center;
+
+}
+.operations button{
+  border-radius: 20px;
+  background-color: #233D50;
+  color: white;
+  padding: 1vh 1vw;
+  cursor: pointer;
+  place-items: center;
+  font-size: 1.5rem;
+  width: fit-content;
+  margin: auto;
+  border: 2px solid transparent;
+}
+
+.operations button:hover{
+  background-color: transparent;
+  color: #233D50;
+  border: 2px solid #233D50;
+}
+
+.resultados{
+  font-size: 1.4rem;
+}
+.resultados div{
+  display: flex;
+  gap:0.5rem;
+  justify-content: center;
+}
+
+
+
+
+#plano{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+footer{
+  padding: 2vh 1vw;
+    background-color: #171717;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer__top{
+  display: flex;
+  justify-content: space-around;
+}
+
+.footer__top .info__general{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.footer__top .info__general span{
+  font-weight: bold;
+}
+
+.footer__top .alumnos{
+  display: flex;
+  width: 30%;
+  justify-content: space-between;
+}
+
+
+.footer__top .alumnos .nombre__alumnos{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.footer__top .alumnos .nombre__alumnos h4{
+font-size: 2rem;
+}
+
+.footer__top .alumnos .id__alumnos{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+
+footer .reserved{
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  /* Estilos para celulares */
+
+  main{
+    flex-direction: column;
+  }
+  .main-left,.main-right{
+    width: 100%;
+  }
+  .main-right{
+    justify-content: center;
+  }
+  .switch{
+    width: 85vw;
+  }
+  
+  .container-representacion{
+    flex-direction: column;
+  }
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 2vw;
+}
+
+::-webkit-scrollbar-track {
+  background: #171717;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #233D50, #171717);
+  border-radius: 10px;
+  border: 2px solid #ffffff; /* hace el efecto de separación */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2f5873, #171717);
+}

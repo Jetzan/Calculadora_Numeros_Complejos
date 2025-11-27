@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Proyecto final números complejos</title>
+  </head>
+  <body>
+    <header>
+      <h1 class="title">Proyecto final numeros complejos</h1>
+    </header>
+    <main id="main">
+      <div class="main-left">
+        
+        <div class="container-representacion">
+          <h5>Representación actual:</h5>
+          <div class="switch">
+            <input type="radio" class="representacion" id="representacion-rectangular" name="tipo-representacion" value="rectangular" checked>
+            <input type="radio" class="representacion" id="representacion-polar" name="tipo-representacion" value="polar">
+  
+            <label for="representacion-rectangular">Rectangular</label>
+            <label for="representacion-polar">Polar</label>
+  
+            <span class="foco"></span>
+  
+          </div>
+        </div>
+
+
+
+        <div class="numeros">
+          <p>Número 1:</p>
+          <div class="numero">
+            <input type="number" id="numero1-1" placeholder="Parte real"/>
+            <span class="j-imaginario">+j</span>
+            <input type="number" id="numero1-2" placeholder="Parte imaginaria"/>
+            <span class="signo-grados">°</span>
+          </div>
+          <p>Número 2:</p>
+          <div class="numero">
+            <input type="number" id="numero2-1" placeholder="Parte real"/>
+            <span class="j-imaginario">+j</span>
+            <input type="number" id="numero2-2" placeholder="Parte imaginaria"/>
+            <span class="signo-grados">°</span>
+          </div>
+        </div>
+
+
+
+        <div class="operations">
+          <button id="sumar">Sumar</button>
+          <button id="restar">Restar</button>
+          <button id="multiplicar">Multiplicar</button>
+          <button id="dividir">Dividir</button>
+        </div>
+
+
+
+        <div class="resultados">
+
+          <div class="resultado-rectangular">
+            <h5>Resultado rectangular:</h5>
+            <span id="res-rectangular"></span>
+          </div>
+          <div class="resultado-pol">
+            
+            <h5>Resultado polar:</h5>
+            <span id="res-polar"></span>
+          </div>
+        </div>
+      </div>
+    
+    </main>
+    <footer>
+      <div class="footer__top">
+        
+        <div class="info__general">
+          <p><span>Curso :</span>Circuitos Eléctricos</p>
+          <p><span>Docente :</span>Arturo Gonzalez Leon</p>
+          <p><span>Carrera :</span>Ingeniería en Sistenas Computacionales</p>
+        </div>
+
+
+
+
+        <div class="alumnos">
+          <div class="nombre__alumnos">
+            <h4>Integrantes: </h4>
+            
+            <p>Angel Gael Andrade Ovalle<span></span></p>
+            <p>Hugo Ernesto Delgado Lucio<span></span></p>
+            <p>Jetzan Azael Esquivel</p>
+          </div>
+          <div class="id__alumnos">
+            <span>516300</span>
+            <span>435016</span>
+            <span>436826</span>
+          </div>
+        </div>
+      </div>
+      <p class="reserved">©Todos los derechos reservados</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjs/lib/browser/math.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
